@@ -1,0 +1,27 @@
+- so_that: Megha asks for help when she gets stuck instead of spending hours searching online.
+  as_a: UWM Student
+  headline: Submit Help Request
+  i_want: Submit a homework help request with the course name and topic.
+  value_why: Enables core matching, essential for time‑saving request flow.
+  business_value: 75
+  tech_note: 'comment: Simple form, captures essential matching data.; advice: Validate fields, enforce required entries.; risk: Missing topic leads to poor match quality.'
+  effort: 3
+  effort_why: Simple form, required fields, quick validation, minimal UI.
+  feature: feature_01
+  feedback: 'Name (Abdul): Add a search option to find study partners based on their courses.'
+- so_that: Megha finds a suitable study partner quickly and saves time completing her coursework.
+  as_a: UWM Student
+  headline: AI Match Students
+  i_want: 🤖 AI matches students based on their courses, knowledge, and availability.
+  value_why: Core algorithm drives matchmaking, but bias risk reduces reliability.
+  business_value: 80
+  tech_note: 'comment: Core algorithm drives matchmaking, uses multiple criteria.; advice: Start with rule‑based model, iterate with ML.; risk: Bias or data gaps may produce unfair matches.'
+  effort: 0
+- so_that: Megha studies with someone who understands her coursework and is available to help.
+  as_a: UWM Student
+  headline: Review & Accept Request
+  i_want: 👤 The student reviews and accepts or declines the study request.
+  value_why: Final control ensures relevance, but notification risk may stall matches.
+  business_value: 65
+  tech_note: 'comment: Review screen provides request details and actions.; advice: Show course, topic, and helper profile clearly.; risk: Users may ignore notifications, causing delays.'
+  effort: 0
